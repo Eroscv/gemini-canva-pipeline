@@ -1,0 +1,11 @@
+# Credenciais e segredos — NUNCA commitar
+.env
+.env.*
+*.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
